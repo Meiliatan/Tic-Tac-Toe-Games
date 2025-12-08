@@ -1,6 +1,6 @@
 import Player from "./Player";
 
-export default function Log({logs}){  //untuk mengatur informasi urutan
+export default function Log({logs}){ 
     return(
         <div id="log">
             {logs.map((turn) => {

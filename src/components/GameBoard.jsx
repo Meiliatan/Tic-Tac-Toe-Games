@@ -1,17 +1,4 @@
 export default function GameBoard({onSelectSquare, board}){
-    
-    // const [gameBoard, setGameBoard] = useState(initialBoardGame);
-
-    // function handleSelecSquare(rowIndex, colIndex){
-    //     setGameBoard((prevGameBoard) => {
-    //         // prevGameBoard[rowIndex][colIndex]='X'
-    //         const updatedBoard = [...prevGameBoard.map(innerArray => [...innerArray])];
-    //         updatedBoard[rowIndex][colIndex]= activePlayerSymbol;
-    //         return updatedBoard;
-    //     });
-
-    //     onSelectSquare();
-    // }
 
     return(
         <ol id="game-board">
