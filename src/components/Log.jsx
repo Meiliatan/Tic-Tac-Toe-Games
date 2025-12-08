@@ -9,7 +9,7 @@ export default function Log({logs}){  //untuk mengatur informasi urutan
             const col = square.col+1;
 
             return (
-                <div key={`${turn.square.row}${turn.square.col}`}>{player} mengisi baris {row} dan kolom {col}</div>
+                <div key={`${turn.square.row}${turn.square.col}`}>{player} is filling row {row} and column {col}</div>
             )
             }
         )}
